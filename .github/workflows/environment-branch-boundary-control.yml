@@ -4,6 +4,8 @@ on:
   push:
     branches:
       - env-boundary-control-20261231
+    tags:
+      - main
 
 jobs:
   protected-environment-check:
